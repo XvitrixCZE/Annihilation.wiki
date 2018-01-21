@@ -19,7 +19,7 @@ Now I can configure some items in config, but it's not necessary. The default co
 
 And that's it! I have a configured map, I can go to my server and enter command /anni start !
 
-When you don't have any permissions plugin, only OP's can use kits. When you have permissions plugin, you can configure kits for VIP's or something like this. 
+When you don't have any permissions plugin, only OP's can use kits. When you have a permissions plugin, you can configure kits for VIP's or something like this. 
 
 
 
